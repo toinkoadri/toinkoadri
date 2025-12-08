@@ -8,60 +8,61 @@
 
 ## 📊 About Me
 
-- Exploring **Data Analytics & Business Intelligence**  
-- Experience with **Python, SQL, Pandas, Databricks, CosmosDB, and Data Visualization**
-- Background in education — strong communication & storytelling skills  
-- Currently working as a Data Management Engineer at ExxonMobil 
-- Creating content focused on **wellness, routines, and authentic lifestyle at TikTok** @toinkodaily 
-- I love building clean analyses, structured projects, and useful documentation  
+I’m a data professional with experience across analytics, data modeling, business insights, and technical problem-solving.  
+My background combines **analytical thinking**, **communication**, and **real-world delivery**, allowing me to bridge technical depth with clear business value.
 
+- Experience with **analytics, BI, data preparation, and exploratory analysis**
+- Strong technical background: Python, SQL, Databricks, MS Azure tools
+- Skilled at connecting data work with business impact  
+- Worked on projects involving graph databases, ETL/ELT, and large datasets  
+- Clear communicator — presentations, documentation, and insights delivery
+- Currently expanding my **portfolio of practical, real-world analytical projects**
+  
 ---
 
 ## 🚀 Technologies & Tools
 
 **Languages & Libraries**
-- Python • Pandas • NumPy  
-- Matplotlib • Seaborn • Plotly  
-- SQL • Databricks • Jupyter  
+Python • SQL • Pandas • NumPy • Matplotlib • Seaborn • Plotly    
 
 **Cloud & Data**
-- Azure (CosmosDB, Synapse, Storage)  
-- Databricks  
-- Big Data Fundamentals  
+Azure (CosmosDB, Storage) • Databricks
 
-**Soft Skills**
-- Business reasoning  
-- Clear communication  
-- Presentation & storytelling  
+**Core Skills**
+Data modeling • Exploratory analysis • Data cleaning • Insight generation  
+Business reasoning • Documentation • Stakeholder communication  
 
 ---
 
-## 📚 Current Projects
+## 📁 Highlight Project
 
-### **Olist E-Commerce Analysis**
-A full portfolio project exploring Brazilian e-commerce data.
+### 📦 **Olist E-Commerce Analytics**  
+An end-to-end analysis of one of the most complete public retail datasets.
 
-**Status:** Phase 1 complete (Data Preparation) ✔  
-Next: Exploratory Analysis, Insights & Final Report
+- Phase 1 **(data preparation)**: ✔ Completed  
+- Phase 2 **(EDA)**: In progress  
 
----
-
-## 🛠️ What I'm Learning Now
-- Advanced data storytelling  
-- Analytics engineering concepts  
-- Visualization best practices  
-- Agile / Scrum applied to data teams  
+This project is being structured as a professional portfolio case, with clear methodology, documentation, and insights.
 
 ---
 
-## ✨ Fun Facts
-- Former emo kid (yes, it shows sometimes)  
-- Obsessed with cozy routines and quiet chaos  
-- Love to design BuJo spreads
+## 💡 What I'm currently focusing on
+
+- Improving the clarity and structure of analytical storytelling  
+- Strengthening BI & analytics engineering practices  
+- Building polished portfolio deliverables  
 
 ---
 
-## 📫 Connect with Me
+## ✨ A bit more about me
+
+- Strong background in education → excellent communicator  
+- Love clean documentation, organized projects, and meaningful insights  
+- Into wellness, routines, and authentic content creation  
+
+---
+
+## 📫 Connect with me
 
 <p align="left">
   <a href="https://www.linkedin.com/in/adriannetoinko" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
