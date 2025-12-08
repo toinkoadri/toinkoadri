@@ -34,15 +34,10 @@ Business reasoning • Documentation • Stakeholder communication
 
 ---
 
-## 📁 Highlight Project
+## Why I Created This Portfolio
 
-### 📦 **Olist E-Commerce Analytics**  
-An end-to-end analysis of one of the most complete public retail datasets.
-
-- Phase 1 **(data preparation)**: ✔ Completed  
-- Phase 2 **(EDA)**: In progress  
-
-This project is being structured as a professional portfolio case, with clear methodology, documentation, and insights.
+My repositories are curated as professional analytical cases — not just code dumps.  
+Each project follows a structured methodology, thorough documentation, and a focus on generating meaningful business insights.
 
 ---
 
